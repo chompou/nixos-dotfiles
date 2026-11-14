@@ -1,9 +1,10 @@
-{ self, ... }:
+{ self, inputs, ... }:
 
 {
   flake.nixosModules.silverpineConfiguration =
     {
       pkgs,
+      inputs,
       ...
     }:
     {
@@ -18,6 +19,7 @@
         self.nixosModules.noctalia
         self.nixosModules.ghostty
         self.nixosModules.umbriel
+        self.nixosModules.panoScrobbler
       ];
 
       boot.kernelPackages = pkgs.linuxPackages_latest;
