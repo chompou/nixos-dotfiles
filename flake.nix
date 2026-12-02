@@ -8,11 +8,6 @@
     noctalia.url = "github:noctalia-dev/noctalia";
     umbriel.url = "github:noctalia-dev/umbriel";
 
-    pano-scrobbler = {
-      url = "github:kawaiiDango/pano-scrobbler-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     hjem = {
       url = "github:feel-co/hjem";
       inputs.nixpkgs.follows = "nixpkgs";

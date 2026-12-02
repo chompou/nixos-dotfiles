@@ -1,10 +1,9 @@
-{ self, inputs, ... }:
+{ self, ... }:
 
 {
   flake.nixosModules.silverpineConfiguration =
     {
       pkgs,
-      inputs,
       ...
     }:
     {
@@ -19,7 +18,6 @@
         self.nixosModules.noctalia
         self.nixosModules.ghostty
         self.nixosModules.umbriel
-        self.nixosModules.panoScrobbler
       ];
 
       boot.kernelPackages = pkgs.linuxPackages_latest;
@@ -88,6 +86,8 @@
         aspell
         godot
 
+        discord
+        spotify
         osu-lazer-bin
         prismlauncher
         vivaldi

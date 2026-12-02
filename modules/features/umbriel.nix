@@ -198,7 +198,7 @@ in
                 scroll_wheel_step = 60;
               };
               focus = {
-                follows_mouse = true;
+                follows_mouse = "sloppy";
                 follows_mouse_max_scroll = 0.0;
               };
             };
